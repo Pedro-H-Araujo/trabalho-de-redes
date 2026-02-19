@@ -1,0 +1,21 @@
+# Binários
+bin/
+obj/
+*.o
+*.out
+
+# Arquivos de teste
+tests/*.dat
+tests/*.log
+tests/*.hash
+tests/received_*
+
+# Editor
+.vscode/
+*.swp
+*.swo
+*~
+
+# Sistema
+.DS_Store
+
